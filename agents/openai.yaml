@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZN ReduceAI Word"
+  short_description: "Naturalize Chinese academic Word drafts"
+  default_prompt: "Use $zn-reduceai-word to revise this Chinese DOCX so it reads more natural and less template-like while preserving academic meaning."
+policy:
+  allow_implicit_invocation: true
